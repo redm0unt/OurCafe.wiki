@@ -2,7 +2,7 @@
 <lu>
 <li> Мурадов Рауль </li>
 <li> Галиуллин Оскар </li>
-<li href='https://github.com/redm0unt'> Чванов Кирилл </li>
+<li> <a href="https://github.com/redm0unt"> Чванов Кирилл </a> </li>
 <li> Бардина Анна </li>
 <li> Клоков Роман </li>
 </lu>
