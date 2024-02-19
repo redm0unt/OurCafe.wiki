@@ -1,11 +1,13 @@
 <h1> Наша команда </h1>
 <ul>
 <li> <a href="https://github.com/vintage1500"> Мурадов Рауль </a> - архитектор баз данных </li>
-<li> <a href="https://github.com/OskarGaliullin231-329"> Галиуллин Оскар </a> - документовод, frontend  </li>
-<li> <a href="https://github.com/redm0unt"> Чванов Кирилл </a> - DevOps, frontend </li>
-<li> <a href="https://github.com/kanniwi"> Бардина Анна </a> - DevOps ,frontend </li>
-<li> <a href="https://github.com/Rinkaro616"> Клоков Роман </a> - frontend </li>
+<li> <a href="https://github.com/OskarGaliullin231-329"> Галиуллин Оскар </a> - документовод, frontend разработчик </li>
+<li> <a href="https://github.com/redm0unt"> Чванов Кирилл </a> - DevOps, frontend разработчик </li>
+<li> <a href="https://github.com/kanniwi"> Бардина Анна </a> - DevOps ,frontend разработчик </li>
+<li> <a href="https://github.com/Rinkaro616"> Клоков Роман </a> - frontend разработчик </li>
 </ul>
 
-<h1> Опиcание </h1>
+<h1> Визитка </h1>
 С помощью нашего приложения вы сможете заказать себе столик и уютно посидеть в приятной компании ароматного кофе, пушистых булочек и вкусных горячих блюд. Если же вы предпочитаете теплый дом холодной улице и не хотите тратить свое время на путь до нашего кафе, то вы вольны заказать себе любое блюдо из нашего  меню, чтобы получить от жизни удовольствие по полной!
+
+<h1> Документация сопроводительная </h1>
